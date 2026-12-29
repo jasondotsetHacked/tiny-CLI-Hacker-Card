@@ -1,0 +1,33 @@
+{
+  "name": "hacker-card",
+  "version": "1.0.0",
+  "description": "Zero-dependency Node.js CLI that prints a styled terminal Hacker Card for @sethacked.",
+  "type": "module",
+  "bin": {
+    "hacker-card": "./bin/hacker-card.js"
+  },
+  "files": [
+    "bin",
+    "src",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "test": "node --test",
+    "start": "node bin/hacker-card.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/jasondotsetHacked/tiny-CLI-Hacker-Card.git"
+  },
+  "keywords": [
+    "cli",
+    "hacker-card",
+    "sethacked",
+    "terminal"
+  ]
+}
